@@ -62,3 +62,4 @@ Set your output to searchable PDF from day one instead of extracting plain text 
 Tesseract OCR Windows is an independent desktop front end. Tesseract is an open source OCR engine maintained by its own project; Windows and PDF are trademarks of their respective owners. This page is not endorsed by or affiliated with those projects.
 
 <!-- m:b864e4e049 -->
+
